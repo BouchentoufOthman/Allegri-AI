@@ -1,0 +1,4 @@
+# Inférence des modèles YOLO ALLEGRI (Gram et paludisme)
+# Python 3.10 à 3.12 (les modèles ont été entraînés sous Python 3.11)
+ultralytics==8.3.235   # même version que l'entraînement des poids best.pt
+sahi==0.14.1           # inférence par tuiles de 1024 px, comme à l'entraînement

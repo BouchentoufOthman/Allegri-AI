@@ -1,0 +1,10 @@
+﻿# --- fichiers a ne pas mettre sur GitHub ---
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+CAPTURES/
+*.zip
+resultats*/
+runs/
